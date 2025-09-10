@@ -1,16 +1,37 @@
-## Hi there 👋
+Hi, I'm Sushmitha K G  
 
-<!--
-**sushmithaa54/sushmithaa54** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science Engineering Student at P.A. College of Engineering, Mangaluru (2022-2026), currently holding a CGPA of 9.04.  
+I am passionate about AI, Machine Learning, Web Development and Blockchain, with a strong interest in solving real-world problems through technology.  
 
-Here are some ideas to get you started:
+My Expertise  
+- Artificial Intelligence and Machine Learning  
+- Web Development (Frontend and Backend)  
+- Database Management (SQL, MongoDB)  
+- Blockchain (Ethereum, Smart Contracts, DApps)  
+- IoT-based Applications and Embedded Systems  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+Technologies and Tools  
+- Programming Languages: Python, C++, C, JavaScript, SQL  
+- Frameworks and Libraries: Flask, React, Pandas, NumPy  
+- Databases: MySQL, MongoDB  
+- Tools and Platforms: GitHub,VS Code, Arduino IDE, Jupiter 
+
+
+Projects I Worked On  
+1.Smart Dustbin for Waste Segregation – IoT + AI/ML-based waste management system using Arduino and sensors  
+2.Brain Tumor Detection using ML – MRI scan and clinical data-based brain tumor classification model  
+3.Blockchain-based Applications – Exploring smart contracts and decentralized solutions  
+
+
+Currently Learning  
+- Advanced Machine Learning techniques  
+- Full-Stack Web Development  
+- Blockchain Development (DApps, Smart Contracts)  
+
+
+Contact Me  
+-LinkedIn:https://www.linkedin.com/in/sushmitha-k-g-17a45027b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app 
+-Email:sushmithakg87@gmail.com 
+  
